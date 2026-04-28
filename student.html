@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Dashboard</title>
+<link rel="stylesheet" href=".css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>UniAttend</h2>
+    <ul>
+        <li onclick="loadPage('dashboard')">Dashboard</li>
+        <li onclick="loadPage('attendance')">Mark Attendance</li>
+        <li onclick="loadPage('history')">Attendance History</li>
+        <li onclick="loadPage('profile')">Profile</li>
+        <li onclick="logout()">Logout</li>
+    </ul>
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+        <h3 id="pageTitle">Dashboard</h3>
+    </div>
+
+    <div class="content" id="contentArea">
+        <!-- Dynamic content loads here -->
+    </div>
+
+</div>
+
+<script src="student.js"></script>
+
+</body>
+</html>

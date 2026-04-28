@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href=".css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body class="center">
+
+<div class="login-container">
+
+<h2>University Attendance System</h2>
+<p>School of Science</p>
+
+<form onsubmit="login(event)">
+
+<input type="text" placeholder="Reg Number / Staff ID" required>
+
+<input type="password" placeholder="Password" required>
+
+<select id="role">
+<option value="student">Student</option>
+<option value="lecturer">Lecturer</option>
+<option value="classrep">Class Rep</option>
+<option value="admin">Admin</option>
+</select>
+
+<button type="submit">Login</button>
+
+</form>
+
+</div>
+
+<script>
+
+function login(e){
+e.preventDefault()
+
+let role = document.getElementById("role").value
+
+// Save role in browser
+localStorage.setItem("userRole", role)
+
+// Redirect based on role
+if(role === "student"){
+window.location.href = "student.html"
+}
+
+else if(role === "lecturer"){
+window.location.href = "lecturer.html"
+}
+
+else if(role === "classrep"){
+window.location.href = "classrep.html"
+}
+
+else if(role === "admin"){
+window.location.href = "admin-dashboard.html"
+}
+
+}
+
+</script>
+
+</body>
+</html>
